@@ -13,7 +13,9 @@ copies, Cursor `.mdc`).
 
 - Journeys live here, not in sayagaki or sunobe.
 - Do not add `review.yml` or attach this suite to product `wait_for`.
-- Playwright on `ubuntu-latest`. Hit public HTTPS only.
+- Playwright on nprd ARC (`dkai-nprd`, or `vars.HADORI_RUNNER`). Not
+  GitHub-hosted `ubuntu-latest` — live apps are 192.168.14.x.
+- Hit live HTTPS (`https://sayagaki.dataknife.net`, later Bolster).
 - Do not put nprd kubeconfig or API keys in git.
 - Do not commit `.env`, smoke tokens, or Playwright traces.
 - CLI smoke is `gates_only` only — never a hosted scout round.

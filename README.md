@@ -5,7 +5,7 @@ user-side UI and CLI checks against apps that are already serving.
 
 Not a code review. [Sayagaki](https://github.com/DataKnifeAI/sayagaki)
 stays the fast written appraisal. This suite is slower and runs on a
-schedule against public HTTPS.
+schedule against live nprd HTTPS (LAN, not GitHub-hosted).
 
 ## First slice
 
@@ -25,8 +25,10 @@ SAYAGAKI_URL=https://sayagaki.dataknife.net npx playwright test
 ```
 
 GitHub Actions: `.github/workflows/daily.yml` (`cron: 0 8 * * *` UTC and
-`workflow_dispatch`). `ubuntu-latest` only. Failures open a GitHub issue.
-No `wait_for`, no `review.yml`, no nprd kubeconfig.
+`workflow_dispatch`). Runner is the nprd ARC scale set `dkai-nprd` (override
+with repo variable `HADORI_RUNNER`). Do not use `ubuntu-latest` — those
+hosts cannot resolve internal `*.dataknife.net`. Failures open a GitHub
+issue. No `wait_for`, no `review.yml`, no kubeconfig in this repo.
 
 ## Secrets
 
