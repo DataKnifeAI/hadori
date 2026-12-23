@@ -28,7 +28,8 @@ GitHub Actions: `.github/workflows/daily.yml` (`cron: 0 8 * * *` UTC and
 `workflow_dispatch`). Runner is the nprd ARC scale set `dkai-nprd` (override
 with repo variable `HADORI_RUNNER`). Do not use `ubuntu-latest` — those
 hosts cannot resolve internal `*.dataknife.net`. Failures open a GitHub
-issue. No `wait_for`, no `review.yml`, no kubeconfig in this repo.
+issue. `review.yml` is the Sayagaki stamp (empty `wait_for` — not Daily).
+No kubeconfig in this repo.
 
 ## Secrets
 
