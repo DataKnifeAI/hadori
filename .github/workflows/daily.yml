@@ -12,7 +12,9 @@ permissions:
 jobs:
   sayagaki:
     name: sayagaki live
-    runs-on: ubuntu-latest
+    # nprd ARC scale-set name is the runs-on label. GitHub-hosted
+    # ubuntu-latest cannot reach 192.168.14.x (bolster/sayagaki).
+    runs-on: ${{ vars.HADORI_RUNNER || 'dkai-nprd' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
