@@ -1,0 +1,12 @@
+{
+  "name": "hadori",
+  "private": true,
+  "description": "Hadori — daily live UI/CLI sweep",
+  "license": "Apache-2.0",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  }
+}
